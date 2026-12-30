@@ -1,8 +1,10 @@
 # Eric Allan Maina
 
-**Full-stack engineer · Backend architecture & cloud infrastructure · Nairobi, Kenya**
+**Software Engineer · Backend Developer · Android Developer · Nairobi, Kenya**
 
-I build messaging platforms and APIs for telecom and media products. My work spans service design, container deployment and the dashboards that product teams use to manage those services.
+I’m a full-stack engineer specializing in backend systems for telecom and media. I build REST APIs and microservices with Java and Spring Boot, Python and Django, and PHP and Laravel. At Viusasa, I helped design a messaging platform that processed **over 5 million messages a day**.
+
+My cloud infrastructure work covers Docker, Kubernetes on AWS and CI/CD with Jenkins. On mobile, I use Flutter and Dart for Android apps like [FoodWings](https://github.com/softMaina/foodwings) and Godot for games like [Mwizi](https://github.com/softMaina/mwizi).
 
 ### Engineering experience
 
@@ -12,7 +14,7 @@ I build messaging platforms and APIs for telecom and media products. My work spa
 | **Viusasa · Royal Media Services** · Full-Stack Developer (Consultant) | I helped design and build a messaging platform that processed **over 5 million messages a day**. I developed the backend in **PHP with Laravel**, integrated content APIs into a **Next.js** streaming dashboard and deployed the application on **AWS**. |
 | **Opnet Ltd** · Full-Stack Developer | I built a **Django and PostgreSQL** document management system that improved workflow efficiency by **50%**. I modeled document workflows in PostgreSQL, wrote queries for document retrieval and integrated third-party services through REST APIs. |
 
-### Architecture in practice
+### Backend architecture and system design
 
 **[How I’d handle a delayed payment receipt](https://allan-maina.pages.dev/#receipts)** — If an SMS gateway times out after a payment succeeds, how can a service retry the receipt without risking a second charge or sending duplicate messages?
 
@@ -24,7 +26,7 @@ I build messaging platforms and APIs for telecom and media products. My work spa
 
 **Tools I work with** · Java, PHP, Python, TypeScript, Spring Boot, Laravel, Flask, Django, React, Next.js, PostgreSQL, Docker, Kubernetes, AWS, Jenkins and Linux.
 
-### Games and simulations
+### Android game development and simulations
 
 - **Maasai Legend** — Guide Lemayan across the savannah and bring a lost calf home.
 - [**Mwizi**](https://github.com/softMaina/mwizi) — Navigate three gaps between four lanes of traffic on Nairobi’s Thika Road.
