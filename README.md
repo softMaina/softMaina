@@ -12,4 +12,4 @@ I build APIs and web applications with Python, Java and TypeScript. I also use G
 | [Pigment](https://github.com/softMaina/Pigment) | Track color and thickness separately on the GPU so a brushstroke can change both the shade and the surface of the paint. |
 | [Mwizi](https://github.com/softMaina/mwizi) | Model the three gaps between four lanes of traffic as the player's paths, with indicators that give the player time to react. |
 
-[Explore my portfolio ↗](https://softmaina.github.io/)
+[Explore my portfolio ↗](https://allan-maina.pages.dev/)
